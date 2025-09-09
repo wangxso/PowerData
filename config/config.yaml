@@ -1,0 +1,9 @@
+user:
+  phone: "your_phone_number"
+
+mqtt:
+  host: "localhost"
+  port: 1883
+  username: ""
+  password: ""
+  topic: "power/report"

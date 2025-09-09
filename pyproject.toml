@@ -1,0 +1,12 @@
+[project]
+name = "powerdata"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "loguru>=0.7.3",
+    "paho-mqtt>=2.1.0",
+    "pyyaml>=6.0.2",
+]

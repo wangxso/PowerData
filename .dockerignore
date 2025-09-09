@@ -1,0 +1,5 @@
+# .dockerignore
+
+.venv
+login_key.txt
+power_monitor.log
